@@ -30,7 +30,7 @@ This link is intentionally a placeholder until a working deployment URL has been
 
 ## Scope and limitations
 
-Static front-end project; calculations run in the browser. Review arithmetic edge cases and avoid evaluating user input as JavaScript.
+Static front-end project; calculations run in the browser through a restricted arithmetic parser rather than JavaScript evaluation. Division by zero and malformed expressions are rejected.
 
 ## Repository
 
